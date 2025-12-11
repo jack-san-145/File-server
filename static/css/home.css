@@ -1,0 +1,5 @@
+body {
+    background-image: url("/static/image/home_image.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
